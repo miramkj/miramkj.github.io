@@ -39,15 +39,21 @@ author_profile: true
   **Global Public Policy and Governance**, 2023.  
   Link: [https://doi.org/10.1007/s43508-023-00062-5](https://doi.org/10.1007/s43508-023-00062-5)
 
-## Work in progress
-- **Social Equality Enhancement of International Climate Finance**  
-  *Under review, with Yi Zhao, Xin Ye, Yang Xie, and Haoqi Qian.*
+## Working papers
+### Grants versus Loans with Shared Borrowers: China and the DAC Donors {#grants-versus-loans}
+
+*Job market paper*
+
+I model how China and OECD Development Assistance Committee donors choose between grants and loans when they finance the same borrowers. The paper examines how each donor’s financing choices affect the other donor and what those effects imply for coordination in countries at risk of debt distress.
+
+- **Greening on Paper: Political Leadership and Climate-Aid Classification**  
+  With Yizhe Wu and Haoqi Qian.
+
+## Papers under review
+- **International Climate Finance and Wealth-Based Disparities in Energy and Health Access**  
+  With Yi Zhao, Xin Ye, Yang Xie, and Haoqi Qian.
 - **Tuning Transformer Models Correctly: A Practical Tutorial on Hyperparameter Optimization and Data Splitting for Behavioral Scientists**  
-  *Under review, with Yu Wang and Haoqi Qian.*
-- **Not All Loans Are Bad: Optimal Allocation of Climate Finance in a Competitive Donor Environment**  
-  *Working paper*
-- **Greening on Paper: Political Incentives and the Reporting of Climate Aid**  
-  *Working paper, with Yizhe Wu and Haoqi Qian.*
+  With Yu Wang and Haoqi Qian.
 
 ## Talks and presentations
 - *Paper presentation*, APSA Annual Conference, Boston, 2026.  
