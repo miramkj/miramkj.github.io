@@ -4,40 +4,34 @@ permalink: /research/
 author_profile: true
 ---
 ## Peer-reviewed articles
-- **Ji Qi**, Yayun Tang, Zhenyi Zhang, Yu Wang, and Haoqi Qian.  
-  *A Benchmark Dataset of Chinese Development Finance with Climate Relevance and SDG Annotations from 2000-2021.*  
-  **Scientific Data**, 2026.  
-  Link: [https://doi.org/10.1038/s41597-026-06605-9](https://doi.org/10.1038/s41597-026-06605-9)
-  
-- **Ji Qi** and Haoqi Qian.  
-  *Rethinking Climate Finance Effectiveness: The Role of Institutional Readiness in Shaping Development Outcomes in Sub-Saharan Africa.*  
-  **Sustainable Development**, 2026.
-  Link: [https://doi.org/10.1002/sd.71583](https://doi.org/10.1002/sd.71583)
-  
-- Wang, Xinfeng, Jingkai Zha, **Ji Qi**, Nan Zhang, Xin Ye, and Yingyao Chen.  
-  *Association between concurrence of risk factors and intimate partner violence against women: Evidence from Demographic and Health Surveys in 53 low- and middle-income countries.*  
-  **BMJ Global Health**, 2026.  
-  Link: [https://doi.org/10.1136/bmjgh-2025-022886](https://doi.org/10.1136/bmjgh-2025-022886)
 
-- Qian, Haoqi, **Ji Qi**, and Weiqi Tang.  
-  *The latest progress and prospects of key parameter estimation for computable general equilibrium models.*  
-  **Journal of Energy and Climate Change**, 2025.  
-  Link: [https://doi.org/10.3724/j.issn.2097-4981.JECC-2025-0012](https://doi.org/10.3724/j.issn.2097-4981.JECC-2025-0012)
+- **Ji Qi**, Yayun Tang, Zhenyi Zhang, Yu Wang, and Haoqi Qian (2026).  
+  A benchmark dataset of Chinese development finance with climate relevance and SDG annotations from 2000–2021.  
+  *Scientific Data, 13*(1), Article 277. [DOI](https://doi.org/10.1038/s41597-026-06605-9)
 
-- Bach, Hanna Mathilda, **Ji Qi**, and Haoqi Qian.  
-  *Unveiling the mixed impacts of Chinese overseas development finance on the low-carbon transitions.*  
-  **Energy, Ecology and Environment**, 2025.  
-  Link: [https://doi.org/10.1007/s40974-024-00348-2](https://doi.org/10.1007/s40974-024-00348-2)
+- **Ji Qi** and Haoqi Qian (2026).  
+  Reassessing climate finance effectiveness in Sub-Saharan Africa: Development outcomes and the role of institutional readiness.  
+  *Sustainable Development*. Advance online publication. [DOI](https://doi.org/10.1002/sd.71583)
 
-- **Ji Qi** and Haoqi Qian.  
-  *Climate finance at a crossroads: It is high time to use the global solution.*  
-  **Carbon Neutrality**, 2023.  
-  Link: [https://doi.org/10.1007/s43979-023-00071-7](https://doi.org/10.1007/s43979-023-00071-7)
+- Xinfeng Wang, Jingkai Zha, **Ji Qi**, Nan Zhang, Xin Ye, and Yingyao Chen (2026).  
+  Association between concurrence of risk factors and intimate partner violence against women: Evidence from Demographic and Health Surveys in 53 low- and middle-income countries.  
+  *BMJ Global Health, 11*(4), Article e022886. [DOI](https://doi.org/10.1136/bmjgh-2025-022886)
 
-- Qian, Haoqi, **Ji Qi**, and Xiang Gao.  
-  *What determines international climate finance? Payment capability, self-interests and political commitment.*  
-  **Global Public Policy and Governance**, 2023.  
-  Link: [https://doi.org/10.1007/s43508-023-00062-5](https://doi.org/10.1007/s43508-023-00062-5)
+- Haoqi Qian, **Ji Qi**, and Weiqi Tang (2025).  
+  Recent development and research prospect of estimating key parameters in computable general equilibrium models.  
+  *Journal of Energy and Climate Change, 1*(3), 392–408. [DOI](https://doi.org/10.3724/j.issn.2097-4981.JECC-2025-0012)
+
+- Hanna Mathilda Bach, **Ji Qi**, and Haoqi Qian (2025).  
+  Unveiling the mixed impacts of Chinese overseas development finance on the low-carbon transitions.  
+  *Energy, Ecology and Environment, 10*(2), 145–166. [DOI](https://doi.org/10.1007/s40974-024-00348-2)
+
+- **Ji Qi** and Haoqi Qian (2023).  
+  Climate finance at a crossroads: It is high time to use the global solution for global problems.  
+  *Carbon Neutrality, 2*(1), Article 31. [DOI](https://doi.org/10.1007/s43979-023-00071-7)
+
+- Haoqi Qian, **Ji Qi**, and Xiang Gao (2023).  
+  What determines international climate finance? Payment capability, self-interests and political commitment.  
+  *Global Public Policy and Governance, 3*(1), 41–59. [DOI](https://doi.org/10.1007/s43508-023-00062-5)
 
 ## Working papers
 ### Grants versus Loans with Shared Borrowers: China and the DAC Donors {#grants-versus-loans}

@@ -11,5 +11,5 @@ My research lies at the intersection of **international political economy**, **c
 
 My dissertation, *Strategic Interaction in Development Finance*, examines how traditional donors respond to Chinese lending. I use project-level data to trace changes in the mix of grants and loans and in where donors fund projects. My [working papers]({{ '/research/#working-papers' | relative_url }}) also examine how financing choices affect shared borrowers and how donor governments classify climate aid.
 
-From October 2025 to September 2026, I was a visiting doctoral researcher at [Heidelberg University](https://www.uni-heidelberg.de/en). I hold a dual master’s degree in Global Political Economy from [Fudan University](https://www.fudan.edu.cn/en/) and [the London School of Economics and Political Science](https://www.lse.ac.uk/), and a Bachelor of Arts from [Shanghai International Studies University](https://en.shisu.edu.cn/).
+From October 2025 to September 2026, I was a visiting doctoral researcher at [Heidelberg University](https://www.uni-heidelberg.de/en). I hold a dual master’s degree in Global Political Economy from [Fudan University](https://www.fudan.edu.cn/en/) and [the London School of Economics and Political Science](https://www.lse.ac.uk/). I also earned a Bachelor of Arts and completed a minor in finance.
 
