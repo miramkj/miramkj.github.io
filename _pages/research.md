@@ -33,17 +33,6 @@ author_profile: true
   What determines international climate finance? Payment capability, self-interests and political commitment.  
   *Global Public Policy and Governance, 3*(1), 41–59. [DOI](https://doi.org/10.1007/s43508-023-00062-5)
 
-## Working papers
-### Grants versus Loans with Shared Borrowers: China and the DAC Donors {#grants-versus-loans}
-
-I model how China and OECD Development Assistance Committee donors choose between grants and loans when they finance the same borrowers. The paper examines how each donor’s financing choices affect the other donor and what those effects imply for coordination in countries at risk of debt distress.
-
-### Greening on Paper: Political Leadership and Climate-Aid Classification {#greening-on-paper}
-
-With Yizhe Wu and Haoqi Qian.
-
-We examine whether development ministers’ backgrounds shape what donor governments count as climate aid. We link OECD aid records from 2000 to 2023 to biographies of development ministers in 29 donor countries and compare official climate labels with the information in project descriptions. Even within the same donor country, the share of climate-tagged aid with little support in those descriptions varies with ministers’ political and professional backgrounds. The findings help explain why reported climate finance can be difficult to compare across donors.
-
 ## Papers under review
 - **International Climate Finance and Wealth-Based Disparities in Energy and Health Access**  
   With Yi Zhao, Xin Ye, Yang Xie, and Haoqi Qian.
