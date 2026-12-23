@@ -48,7 +48,7 @@ author_profile: true
 - *Paper presentation*, Climate Leadership Forum, Harbin Institute of Technology, 2025.  
 - *Paper presentation*, 7th International Conference on Public Policy, Chiang Mai University, 2025.  
 - *Paper presentation*, 20th Biennial Conference of the International Association for the Study of the Commons (IASC), University of Massachusetts Amherst, 2025.  
-- *Presenter*, S3 Sustainability Forum, Ph.D. Session, Fudan University, 2025.  
+- *Presenter*, 2nd S3 Sustainability Forum, Ph.D. Session (Fudan University, National University of Singapore, and Korea University), Shanghai, 2025.  
 - *Presenter*, Sydney–Fudan Climate and Health Forum, University of Sydney, 2024.  
 - *Paper presentation*, International Conference on Climate and Energy Finance, Shandong University, 2024.  
 - *Delegate*, Yenching Global Symposium, Peking University, 2024.  
