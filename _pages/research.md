@@ -39,14 +39,16 @@ author_profile: true
 - **Tuning Transformer Models Correctly: A Practical Tutorial on Hyperparameter Optimization and Data Splitting for Behavioral Scientists**  
   With Yu Wang and Haoqi Qian.
 
-## Talks and presentations
-- *Paper presentation*, APSA Annual Conference, Boston, 2026.  
-- *Paper presentation*, APPAM Annual Conference, Seattle, 2025.  
+## Conferences and workshops
+- *Planned attendance*, 13th Environmental Politics and Governance (EPG) Conference, London, 2027.  
+- CANSPPA-IIAS-NASPAA Conference, Fudan University, Shanghai, 2026 (Best Paper Award).  
+- *Paper presentation*, American Political Science Association (APSA) Annual Meeting, Boston, 2026.  
+- *Paper presentation*, Association for Public Policy Analysis and Management (APPAM) Fall Research Conference, Seattle, 2025.  
 - *Paper presentation*, FHM+ Development Economics Workshop, University of Stuttgart, 2025.  
 - *Paper presentation*, Climate Leadership Forum, Harbin Institute of Technology, 2025.  
 - *Paper presentation*, 7th International Conference on Public Policy, Chiang Mai University, 2025.  
-- *Paper presentation*, 20th Biennial Conference of the IASC, University of Massachusetts Amherst, 2025.  
-- *Presenter*, S3 Sustainability Forum PhD Session, Fudan University, 2025.  
+- *Paper presentation*, 20th Biennial Conference of the International Association for the Study of the Commons (IASC), University of Massachusetts Amherst, 2025.  
+- *Presenter*, S3 Sustainability Forum, Ph.D. Session, Fudan University, 2025.  
 - *Presenter*, Sydney–Fudan Climate and Health Forum, University of Sydney, 2024.  
 - *Paper presentation*, International Conference on Climate and Energy Finance, Shandong University, 2024.  
 - *Delegate*, Yenching Global Symposium, Peking University, 2024.  
